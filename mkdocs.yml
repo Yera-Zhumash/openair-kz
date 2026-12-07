@@ -1,6 +1,6 @@
 site_name: OpenAir KZ
-site_url: https://REPLACE_ORG.github.io/openair-kz/
-repo_url: https://github.com/REPLACE_ORG/openair-kz
+site_url: https://yera-zhumash.github.io/openair-kz/
+repo_url: https://github.com/Yera-Zhumash/openair-kz
 nav:
   - Home: index.md
   - Installation: installation.md
